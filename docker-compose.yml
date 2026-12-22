@@ -135,6 +135,8 @@ services:
       - NEXTAUTH_URL=${TYPEBOT_BUILDER_URL}
       - NEXT_PUBLIC_VIEWER_URL=${TYPEBOT_VIEWER_URL}
       - ENCRYPTION_SECRET=${TYPEBOT_ENCRYPTION_SECRET}
+      # Permite que Typebot llame al webhook de n8n en la red interna de Docker
+      - SSRF_ALLOWED_HOSTS=n8n
       - ADMIN_EMAIL=${ADMIN_EMAIL}
       - SMTP_HOST=mailpit
       - SMTP_PORT=1025
@@ -157,6 +159,8 @@ services:
       - NEXTAUTH_URL=${TYPEBOT_VIEWER_URL}
       - NEXT_PUBLIC_VIEWER_URL=${TYPEBOT_VIEWER_URL}
       - ENCRYPTION_SECRET=${TYPEBOT_ENCRYPTION_SECRET}
+      # Permite que Typebot llame al webhook de n8n en la red interna de Docker
+      - SSRF_ALLOWED_HOSTS=n8n
     extra_hosts:
       - "host.docker.internal:host-gateway"
     depends_on:
