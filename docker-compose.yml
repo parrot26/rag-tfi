@@ -95,6 +95,9 @@ services:
     networks:
       - rag-network
     restart: unless-stopped
+    environment:
+      # Desactiva el envío de estadísticas de uso anónimas a Qdrant
+      - QDRANT__TELEMETRY_DISABLED=true
     ports:
       - "6333:6333"
       - "6334:6334"

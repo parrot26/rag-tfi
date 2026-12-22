@@ -212,7 +212,7 @@ El flujo de n8n requiere dos modelos en Ollama. Debes descargarlos en el contene
    * Ve a n8n, abre el nodo **Webhook** (el trigger del chat) y copia la **Production URL** (o Test URL si estás haciendo pruebas).
    * En Typebot, pega esta URL en el campo URL del bloque Webhook.
    * La plantilla importada trae una URL de ejemplo apuntando al servidor original de desarrollo (`http://n8n.137.131.129.119.nip.io:5678/webhook/typebot`); reemplázala por la de tu propia instancia.
-   * *Nota en Docker*: Como los contenedores se comunican internamente, puedes usar la dirección de red interna de Docker: `http://n8n-rag-v2:5678/webhook/typebot` en lugar de `localhost`.
+   * *Nota en Docker*: Como los contenedores se comunican internamente, puedes usar la dirección de red interna de Docker: `http://n8n:5678/webhook/typebot` en lugar de `localhost`.
 5. Publica el bot haciendo clic en **Publish** en la esquina superior derecha.
 
 ---
